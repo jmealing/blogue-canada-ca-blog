@@ -6,7 +6,7 @@ title:  "Un système de conception pour le gouvernement du Canada&nbsp;: produir
 
 ---
 
-En septembre 2019, le Bureau de la transformation numérique (BTN) et ses collaborateurs de partout au gouvernement du Canada se sont réunis pour concrétiser la vision d’un système de conception pour le gouvernement du Canada.
+En septembre 2019, le Bureau de l’expérience Canada.ca (BEC) et ses collaborateurs de partout au gouvernement du Canada se sont réunis pour concrétiser la vision d’un système de conception pour le gouvernement du Canada.
 
 Des personnes talentueuses dans l’ensemble du gouvernement du Canada, provenant notamment des Systèmes de conception Aurora et Clone (Nuage des talents), du Service numérique canadien, de l’Académie du numérique, de la Boîte à outils de l’expérience Web, d’Innovation, Sciences et Développement économique Canada, de l’Agence du revenu du Canada, d’Immigration, Réfugiés et Citoyenneté Canada  et du ministère de la Défense nationale  ont pris part à la journée.
 
@@ -81,7 +81,7 @@ Si vous souhaitez tester le nouveau style de documentation ou contribuer au syst
 * [dto.btn@tbs-sct.gc.ca](mailto:dto.btn@tbs-sct.gc.ca)
 * [Joignez-vous à la conversation sur Slack](https://design-gc-conception.slack.com/join/shared_invite/enQtODE1OTc5Mzg5NzQ4LWQ3MjZjMTdjMjk2ZTZmMTJjYWQ3ZmRiNDYwYjRmN2NjYzQyNjFlNDBlY2FkNWE1ODg2YjExY2QwZmVjN2MwMGM)
 
-Nous publierons d’autres mises à jour sur le système de conception du gouvernement du Canada dans de futurs billets de blogue. Abonnez-vous à la [liste d’envoi du Bureau de la transformation numérique]( {{ "/pages/signup.html" | prepend: site.urlalt[ page.lang ] }} ) pour recevoir les billets de blogue dans votre boîte de réception.
+Nous publierons d’autres mises à jour sur le système de conception du gouvernement du Canada dans de futurs billets de blogue. Abonnez-vous à la [liste d’envoi du Bureau de l’expérience Canada.ca]( {{ "/pages/signup.html" | prepend: site.urlalt[ page.lang ] }} ) pour recevoir les billets de blogue dans votre boîte de réception.
 
 ## Pour en savoir davantage
 
